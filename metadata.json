@@ -1,0 +1,7 @@
+{
+    "name": "Heart Anomaly",
+    "description": "ECG monitoring with BLE streaming for heart rate anomaly detection",
+    "category": "hardware",
+    "author": "user",
+    "revision": 1
+}
